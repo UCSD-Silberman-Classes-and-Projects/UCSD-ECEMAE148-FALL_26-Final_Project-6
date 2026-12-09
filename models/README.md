@@ -7,6 +7,7 @@ The trained model is **not committed** to this repository (`*.blob` is in `.giti
 - **Classes:** `axolotl` (goalie, marks the goal line), `ball`, `cone` (opposing player), `goal`.
 - **Optional config:** if `fredrick_detection.json` sits next to the blob, labels and anchors are read from it.
 - **Host decoder:** `oakd_detector.py` imports `decode_multihead_yolo()` from `/home/projects/model_test/test_oakd.py` in the container.
+- **Download:** fredrick_detection.blob from the [v1.0-final-demo release](../../releases/tag/v1.0-final-demo).
 
 Use a different model with:
 ```bash

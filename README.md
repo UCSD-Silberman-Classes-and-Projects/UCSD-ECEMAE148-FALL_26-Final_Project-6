@@ -82,6 +82,7 @@ One ROS 2 `ament_python` package, `soccer_bot`, with two nodes plus a helper:
 | `cmd` (`soccer_bot/cmd.py`) | Second-terminal helper: `start`, `stop`, `status`, `watch`, `press`, `release`. |
 | `launch/bringup.launch.py` | One launch for a session: course LiDAR + VESC drivers, Foxglove bridge, detector and brain. |
 
+
 ```
  OAK-D ──► oakd_detector ──/soccer/detections──┐
                                                 ├─► soccer_brain ──/cmd_vel──► VESC
