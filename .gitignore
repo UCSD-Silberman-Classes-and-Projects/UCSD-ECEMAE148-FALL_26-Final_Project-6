@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# colcon / ROS 2 build output
+build/
+install/
+log/
+
+# Models (too big for git, live in the course container)
+*.blob
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
