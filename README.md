@@ -164,7 +164,6 @@ Field-layout sweeps are in [analysis/](analysis/README.md).
 - The real full-lock turning radius has never been measured. `MIN_TURN_RADIUS = 0.25` is deliberately tighter than the car can turn, so avoidance circles are driven at full lock.
 - Avoiding the cone has not been tested on the real field. The sim struggles when the cone sits 0.5 to 0.75 m straight behind the ball.
 - The funnel forks' position relative to the front axle was read off a photo, not measured.
-- The detector imports `decode_multihead_yolo()` from `/home/projects/model_test/test_oakd.py` in the course container, which is not part of this repo.
 - `LIDAR_FORWARD_DEG`, `CAM_YAW_DEG` and `CAM_HFOV_DEG` are best guesses (see [docs/FIRST_LAUNCH_CHECKLIST.md](docs/FIRST_LAUNCH_CHECKLIST.md)).
 - Not built: return to start, several players, celebration, status light.
 

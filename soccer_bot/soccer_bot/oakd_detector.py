@@ -64,7 +64,8 @@ except ImportError:  # image publishing is optional
 # "blob"     on-device YOLO decoder (did not give correct boxes on depthai 3.12)
 # "roboflow" roboflowoak package
 DETECTOR_BACKEND = os.environ.get("SOCCER_BACKEND", "host")
-HOST_DECODER_DIR = "/home/projects/model_test"     # where test_oakd.py lives
+_HERE = os.path.dirname(os.path.abspath(__file__))
+HOST_DECODER_DIR = _HERE if os.path.isfile(os.path.join(_HERE, "test_oakd.py")) else "/home/projects/model_test"
 
 # ---- "blob" backend files ------------------------------------------------------
 BLOB_PATH = os.environ.get("SOCCER_BLOB",
